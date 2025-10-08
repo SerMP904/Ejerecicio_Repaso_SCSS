@@ -1,8 +1,11 @@
 $color: black;
 $color_clarito: white;
+$tamaño_normal: 30px;
+$tamaño_responsive: 3rem;
 
 header{
     background-color: $color;
-    font-size: 40px;
+    font-size: $tamaño_normal;
     color: $color_clarito;
+    text-align: center;
 }

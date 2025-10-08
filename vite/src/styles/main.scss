@@ -1,0 +1,31 @@
+@use '_mixins.scss';
+@use '_variables.scss';
+
+main{
+    color: white;
+    .prueba{
+        $colors: (title: $color, content: $color_clarito, resumen: $color_oscuro);
+        $tamaños: (title: $tamaño_grande, content: $tamaño_normal, resumen: $tamaño_responsive);
+        @each $parte, $tamaño in $tamaños {
+        .card-#{$parte}{
+         font-size: $tamaño;
+        }
+    }
+        @each $parte, $colorin in $colors {
+        .card-#{$parte}{
+        background-color: $colorin;
+            }
+        }
+    }
+    .pseudo{
+        background-color: black;
+        &:hover{
+            font-size: $tamaño_grande;
+            background-color: $color_clarito;
+        }
+    }
+    section{
+        @include border-radius(50%);
+    }
+
+}
